@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="735" viewBox="0 0 1200 735">
+<rect width="1200" height="735" fill="#151b24"/>
+<text x="52" y="70" fill="#f5f5f4" font-size="37" font-family="sans-serif" font-weight="bold">兽人突击队｜三种关键材质的分层位置</text>
+<text x="54" y="106" fill="#aab3c0" font-size="19" font-family="sans-serif">从左到右：阴影 → 主色 → 亮面 → 极亮点；颜色示意，不等于真实干色</text>
+<line x1="52" x2="1148" y1="133" y2="133" stroke="#505764"/>
+<text x="53" y="195" fill="#f6f2e8" font-size="28" font-weight="bold" font-family="sans-serif">01 兽人皮肤 · 肌肉分层</text>
+<text x="55" y="226" fill="#b8c4b1" font-size="18" font-family="sans-serif">CV073＋少量黑 → HS-10 扎克绿 → HS-10＋基础黄 → Flayed One Flesh 极细点光</text>
+<g transform="translate(45 250)">
+<rect x="0" y="0" width="256" height="130" rx="14" fill="#243321"/><path d="M30 110 Q36 23 106 27 Q161 -4 212 29 Q249 75 190 108Z" fill="#3d4a29"/><path d="M78 101 Q84 53 133 39 Q174 25 201 51 Q187 83 150 87Z" fill="#718143"/><path d="M126 45 Q169 30 184 55" fill="none" stroke="#afbf6c" stroke-width="9" stroke-linecap="round"/>
+<rect x="282" width="256" height="130" rx="14" fill="#243321"/><path d="M300 110 Q325 23 385 27 Q448 -4 493 29 Q531 75 465 108Z" fill="#3d4a29"/><path d="M351 101 Q363 45 409 37 Q457 25 489 51 Q464 88 432 95Z" fill="#829448"/><path d="M408 42 Q455 25 474 50" fill="none" stroke="#b1c56e" stroke-width="11" stroke-linecap="round"/>
+<rect x="564" width="256" height="130" rx="14" fill="#243321"/><path d="M600 109 Q610 23 672 27 Q733 -4 775 29 Q811 75 749 108Z" fill="#42512b"/><path d="M651 101 Q652 42 697 36 Q748 24 769 47 Q758 78 719 93Z" fill="#899b4a"/><path d="M698 42 Q748 24 758 51" fill="none" stroke="#c4ca70" stroke-width="10" stroke-linecap="round"/><circle cx="745" cy="42" r="4" fill="#e8deb4"/>
+<rect x="846" width="256" height="130" rx="14" fill="#243321"/><path d="M878 109 Q889 23 948 27 Q1012 -4 1067 29 Q1085 75 1042 108Z" fill="#45532e"/><path d="M924 101 Q936 45 975 36 Q1027 20 1057 51 Q1047 80 1003 93Z" fill="#85984b"/><path d="M973 41 Q1026 29 1042 52" fill="none" stroke="#c6d37d" stroke-width="11" stroke-linecap="round"/><path d="M1025 40 L1032 43" stroke="#f4e4bb" stroke-width="4"/>
+</g>
+<text x="53" y="435" fill="#f6f2e8" font-size="28" font-weight="bold" font-family="sans-serif">02 冷钢 NMM · 刀刃的明暗切换</text>
+<text x="55" y="466" fill="#b4c0cf" font-size="18" font-family="sans-serif">深黑 → Fenrisian Grey → CU107 灰白 → White Scar 细亮边；暗面应保留</text>
+<g transform="translate(55 488)">
+<path d="M15 58 L165 4 L268 12 L150 78Z" fill="#252b35"/><path d="M165 4 L268 12 L150 78 Z" fill="#60778a"/><path d="M165 4 L268 12 L150 78" fill="none" stroke="#e2eaf1" stroke-width="3"/>
+<path d="M307 58 L457 4 L560 12 L442 78Z" fill="#2e343e"/><path d="M457 4 L560 12 L442 78Z" fill="#7a8e9e"/><path d="M457 4 L560 12 L442 78" fill="none" stroke="#e4ebef" stroke-width="4"/>
+<path d="M598 58 L748 4 L851 12 L733 78Z" fill="#1b2028"/><path d="M748 4 L851 12 L733 78Z" fill="#b4c5d0"/><path d="M748 4 L851 12 L733 78" fill="none" stroke="#ffffff" stroke-width="5"/>
+<path d="M890 58 L1040 4 L1143 12 L1025 78Z" fill="#20242c"/><path d="M1040 4 L1143 12 L1025 78Z" fill="#bbc9d4"/><path d="M1040 4 L1143 12 L1025 78" fill="none" stroke="#ffffff" stroke-width="6"/>
+</g>
+<text x="53" y="627" fill="#f6f2e8" font-size="28" font-weight="bold" font-family="sans-serif">03 皮革 · 只提亮磨损边缘</text>
+<text x="55" y="657" fill="#c7b2a3" font-size="18" font-family="sans-serif">戈尔戈棕＋黑压缝 → 戈尔戈棕底色 → CV072 黄土黄窄线／点状擦痕</text>
+<rect x="55" y="679" width="330" height="27" rx="5" fill="#3a261e"/><rect x="411" y="679" width="330" height="27" rx="5" fill="#714b36"/><rect x="767" y="679" width="380" height="27" rx="5" fill="#875a37"/><path d="M780 688 L838 684 M917 686 L954 689 M1071 689 L1129 682" stroke="#c5a06b" stroke-width="3" stroke-linecap="round"/>
+</svg>

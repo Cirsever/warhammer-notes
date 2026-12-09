@@ -1,0 +1,6 @@
+_meta/*.b64
+_meta/download-urls.json
+_meta/download-list.tsv
+_meta/batch*.json
+_meta/pages-full.json
+.DS_Store

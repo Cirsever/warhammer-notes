@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>04A｜Codex 逐角色渲染提示词工作包 · 战锤笔记</title>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="site"><div class="inner"><a class="brand" href="../index.html">战锤笔记</a><nav><a href="../index.html">首页</a><a href="../index.html#sec-army">军表</a><a href="../index.html#sec-paint-scheme">涂装</a><a href="../index.html#sec-paints">颜料</a><a href="../index.html#sec-works">作品</a></nav></div></header>
+<main class="wrap">
+<h1>04A｜Codex 逐角色渲染提示词工作包</h1>
+<div class="meta">来源：<a href="https://app.notion.com/p/41bdf2a9f05781429e4ad55137943361?pvs=204" target="_blank" rel="noopener">Notion 原文</a> · Notion 最后编辑：2026-12-01 19:16（Asia/Shanghai） · 本站整理日期：2026-12-09（Asia/Shanghai）</div>
+<nav class="toc"><h2>本页目录</h2><ol><li class="toc-h2"><a href="#01-先核对对象-不要混盒">01｜先核对对象，不要混盒</a></li><li class="toc-h3"><a href="#a-2026-space-wolves-battleforce-champions-of-fenris">A. 2026 Space Wolves Battleforce: Champions of Fenris</a></li><li class="toc-h3"><a href="#b-kill-team-wolf-scouts">B. Kill Team: Wolf Scouts</a></li><li class="toc-h3"><a href="#c-官方风格参考">C. 官方风格参考</a></li><li class="toc-h2"><a href="#02-给-codex-的总规则">02｜给 Codex 的总规则</a></li><li class="toc-h2"><a href="#03-统一配色变量">03｜统一配色变量</a></li><li class="toc-h2"><a href="#04-champions-of-fenris-角色提示词">04｜Champions of Fenris：角色提示词</a></li><li class="toc-h3"><a href="#04a-logan-grimnar">04A｜Logan Grimnar</a></li><li class="toc-h3"><a href="#04b-arjac-rockfist">04B｜Arjac Rockfist</a></li><li class="toc-h3"><a href="#04c-wolf-guard-terminator-15-逐模型槽位提示词">04C｜Wolf Guard Terminator ×15：逐模型槽位提示词</a></li><li class="toc-h2"><a href="#05-太空野狼杀戮小队-狼侦察-wolf-scouts-逐角色图">05｜太空野狼杀戮小队：狼侦察（Wolf Scouts）逐角色图</a></li><li class="toc-h3"><a href="#05a-芬里斯狼-fenrisian-wolf">05A｜芬里斯狼（Fenrisian Wolf）</a></li><li class="toc-h3"><a href="#05b-狼群队长-pack-leader">05B｜狼群队长（Pack Leader）</a></li><li class="toc-h3"><a href="#05c-持牙者-医疗专家-fangbearer">05C｜持牙者（医疗专家）（Fangbearer）</a></li><li class="toc-h3"><a href="#05d-霜眼-射手-frosteye">05D｜霜眼（射手）（Frosteye）</a></li><li class="toc-h3"><a href="#05e-枪手-等离子-gunner">05E｜枪手（等离子）（Gunner）</a></li><li class="toc-h3"><a href="#05f-陷阱专家-trapmaster">05F｜陷阱专家（Trapmaster）</a></li><li class="toc-h3"><a href="#05g-符文祭司斯卡尔德-rune-priest-skjald">05G｜符文祭司斯卡尔德（Rune Priest Skjald）</a></li><li class="toc-h3"><a href="#05h-猎手-hunter">05H｜猎手（Hunter）</a></li><li class="toc-h2"><a href="#06-wolf-scouts-实际构筑注意事项">06｜Wolf Scouts 实际构筑注意事项</a></li><li class="toc-h2"><a href="#07-每个角色必须产出的文件">07｜每个角色必须产出的文件</a></li><li class="toc-h2"><a href="#08-统一负面提示词">08｜统一负面提示词</a></li><li class="toc-h2"><a href="#09-给-codex-的执行顺序">09｜给 Codex 的执行顺序</a></li><li class="toc-h2"><a href="#10-官方参考链接清单">10｜官方参考链接清单</a></li></ol></nav><aside class="callout callout-blue_bg"><span class="callout-icon">🎯</span><div>这份页面是给 Codex 的图片生成工作包。目标不是生成一张整队海报，而是为每个实际模型生成一张完整渲染示意图，并配一张多视角参考图。
+
+<p>固定输出：正面 3/4、背面 3/4、左侧、右侧、背面和俯视细节；每个模型单独成图，不把多个不同模型拼成一只；保持 Games Workshop 原始雕刻、头部、武器、狼饰和装备不变。</div></aside></p>
+
+<h2 id="01-先核对对象-不要混盒">01｜先核对对象，不要混盒</h2>
+
+<h3 id="a-2026-space-wolves-battleforce-champions-of-fenris">A. 2026 Space Wolves Battleforce: Champions of Fenris</h3>
+
+<p>官方商品页写明为 17 个塑料模型：Logan Grimnar、Arjac Rockfist、15 个 Wolf Guard Terminators。</p>
+
+<ul>
+<li><a href="https://www.warhammer.com/en-WW/shop/space-wolves-champions-of-fenris-2026" target="_blank" rel="noopener">Games Workshop 官方商品页：Space Wolves Battleforce: Champions of Fenris</a></li>
+<li><a href="https://www.warhammer-community.com/en-gb/articles/17yaxs02/new-battleforce-boxes-revealed-for-warhammer-40000/" target="_blank" rel="noopener">Warhammer Community 官方 Battleforce 公告</a></li>
+</ul>
+
+<h3 id="b-kill-team-wolf-scouts">B. Kill Team: Wolf Scouts</h3>
+
+<p>官方商品页写明为 6 个塑料模型：1 只 Fenrisian Wolf 加 5 名人形 Wolf Scouts。Pack Leader、Fangbearer、Frosteye、Gunner、Trapmaster、Rune Priest Skjald 和 Hunter 是 5 名人形的可选专家构筑，不是额外的 7 个实体模型。</p>
+
+<ul>
+<li><a href="https://www.warhammer.com/en-US/shop/kill-team-wolf-scouts-2026" target="_blank" rel="noopener">Games Workshop 官方商品页：Kill Team: Wolf Scouts</a></li>
+<li><a href="https://www.warhammer-community.com/en-gb/articles/9id9frjk/kill-team-dead-silence-wolf-scouts-command-mystical-storms-to-hunt-their-prey/" target="_blank" rel="noopener">Warhammer Community 官方 Wolf Scouts 文章</a></li>
+</ul>
+
+<h3 id="c-官方风格参考">C. 官方风格参考</h3>
+
+<p>官方 Space Wolves 文章明确把视觉重点放在浅蓝灰动力甲、Fenris 部族纹样、皮毛、护符和图腾；官方商品页还提供产品图库和 360 度查看入口。Codex 应把官方图作为材质和色块参考，不复制官方构图，也不把官方官涂误写成用户实物。</p>
+
+<ul>
+<li><a href="https://www.warhammer-community.com/en-gb/articles/9lj8ew6i/starting-a-space-wolves-army-in-warhammer-40000-everything-you-need-to-know-from-painting-to-lore/" target="_blank" rel="noopener">官方 Space Wolves 涂装与背景文章</a></li>
+<li><a href="https://paint.warhammer.com/" target="_blank" rel="noopener">官方 Citadel Colour / Paint Warhammer</a></li>
+</ul>
+
+<h2 id="02-给-codex-的总规则">02｜给 Codex 的总规则</h2>
+
+<p>下面这一段放在每一次生成任务的最前面。后面每张角色卡只替换“角色变量”。</p>
+
+<pre><code class="lang-txt">你是 Warhammer 40,000 微缩模型渲染参考图制作助手。
+
+任务：根据用户上传的该模型实物照片、官方产品图和角色卡，生成一张“可直接指导手涂”的完整渲染示意图，并生成一张同一模型的多视角参考图。
+
+必须保留：原始 Games Workshop 雕刻、模型比例、头部、肩甲、披风、皮毛、狼饰、武器、弹匣、背包、符文和所有用户实物中可见的装备。不要发明新武器，不要把别的角色的装备移植过来，不要把不同模型融合成一只。
+
+视觉体系：Space Wolves 冷灰蓝动力甲；暗灰蓝阴影；灰褐或冷灰皮毛；骨白牙齿与饰物；黑铁武器；少量旧铜；暗红识别色；冰蓝符文或能量点光。圣诞包主力比 Wolf Scouts 明亮半档，Wolf Scouts 更暗、更脏、更接近雪线行动。
+
+涂装必须能落到模型表面：清晰显示阴影区、主色区、窄边高光、金属材质、皮毛方向、骨色层次、红色识别点和雪地旧化。不要使用不可执行的空气刷大光晕，不要把所有边缘描成纯白，不要把整件模型做成发光雕像。
+
+构图 1：单模型完整渲染板。模型站在蓝灰雪地底座上，三分之四正面，完整显示头部、武器、肩甲、皮毛和底座。纯净中性浅灰背景，均匀漫射光，左前上方主光，右后方弱冷光，足够看清暗灰蓝盔甲。
+
+构图 2：同一模型多视角板。严格保持同一个模型和同一套涂装，按 2×3 排列：正面、左前 3/4、右前 3/4、左侧、右侧、背面。每个角度模型大小一致，底座高度一致，背景一致。不要把不同姿态、不同武器或不同头盔混进多视角板。
+
+在图中用小型、克制的英文标签标注材质：ARMOUR、FUR、BONE、WEAPON、CLOTH、SNOW。不要添加长段落，不要添加规则数据，不要添加无关的军徽文字。
+
+输出两张图：
+1. 完整三维渲染示意图，适合看整体配色和材质；
+2. 多视角参考图，适合看正面、侧面、背面和顶部细节。
+
+如果用户实物照片与官方参考图冲突，以用户实物照片为准；如果照片没有显示某个角度，不要补造该角度的装备，标记为“需实物确认”。</code></pre>
+
+<h2 id="03-统一配色变量">03｜统一配色变量</h2>
+
+<p>将这一段接在总规则后。它把“漂亮的概念图”约束成能实际施工的模型参考。</p>
+
+<pre><code class="lang-txt">配色执行：
+- 动力甲主色：冷灰蓝；阴影保留接近黑色的深灰蓝；受光面用较浅冷灰；最高转角只用少量灰白。
+- 主力盔甲比 Wolf Scouts 亮半档；Wolf Scouts 的阴影面积更大，边缘高光更破碎。
+- 皮毛：主力使用暖灰褐或中性灰褐；Wolf Scouts 使用更冷、更脏的灰褐。顺着毛流表现，不画成平滑塑料。
+- 骨饰、狼牙和符文骨片：棕灰阴影 → 骨白主色 → 浅骨色尖端；尖端不全部纯白。
+- 武器：黑铁或冷钢；枪口、链齿缝和装甲接缝保持暗，不用整块亮银。
+- 织物：深酒红或暗红作为节庆与队伍识别色，面积小而集中；绿色只允许出现在极少量松枝、绳结或自由装饰。
+- 金属装饰：旧铜或暗金，只用于铃铛、扣件、徽章、符牌和少量饰边。
+- 能量：冰蓝，只用于眼睛、符文、等离子和少量设备；不做大面积蓝色光晕。
+- 底座：蓝灰雪地、黑褐岩石；主力雪更干净，侦查雪混合泥污和鞋印。</code></pre>
+
+<h2 id="04-champions-of-fenris-角色提示词">04｜Champions of Fenris：角色提示词</h2>
+
+<h3 id="04a-logan-grimnar">04A｜Logan Grimnar</h3>
+
+<p><b>参考图输入：</b>上传官方 Champions of Fenris 商品页中的 Logan 图片，再上传你自己的模型正面、侧面、背面照片。</p>
+
+<pre><code class="lang-txt">角色变量：Logan Grimnar，Great Wolf，Champions of Fenris 战团领袖。
+
+重点保留：官方模型的巨大身形、战斗姿态、长柄武器、战团领袖装备、狼皮、毛皮边缘、符文和肩甲徽记。以用户实物为准，不把其他 Wolf Guard Terminator 的装备移植给他。
+
+渲染目标：他是整套圣诞包的视觉中心，比普通 Wolf Guard Terminator 更亮、更复杂、更有旧王者气质。冷灰蓝终结者甲作为大面积主体；深灰蓝压入甲片接缝；狼皮使用灰褐到骨白毛尖；武器做黑铁与冷银边缘；徽记和金属装饰使用旧铜或暗金；暗红只作为很小的誓带或识别色。
+
+必须展示：完整的狼皮方向、肩甲和胸甲徽记、武器前后两面、腿甲高光、背面装备、底座雪层和所有可见骨饰。多视角板必须是同一把武器、同一头部、同一套肩甲。
+
+不要：把 Logan 画成普通无皮毛 Terminator；增加王座、狼坐骑、额外旗帜或新的宠物；使用鲜艳圣诞红绿；让金属和雪把冷灰蓝甲完全盖住。</code></pre>
+
+<p><b>Logan Grimnar｜完整渲染</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_Logan_Grimnar_render.png" alt="Champions_Logan_Grimnar_render.png" loading="lazy"><figcaption>Champions_Logan_Grimnar_render.png</figcaption></figure>
+
+<p><b>Logan Grimnar｜六视角参考</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_Logan_Grimnar_views.png" alt="Champions_Logan_Grimnar_views.png" loading="lazy"><figcaption>Champions_Logan_Grimnar_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />冷蓝灰甲片铺主色，深蓝灰压缝，肩膝转角拉窄灰白边。披肩与两只伴狼顺毛刷灰褐和浅骨色，骨饰独立提亮。斧身和腕枪用黑铁，斧刃按六视角图以冷钢收边。铜色留给徽章和扣件，暗红放誓带，底座用干净蓝灰雪。 侧后方的生成细节以实物雕刻为准。</p>
+
+<h3 id="04b-arjac-rockfist">04B｜Arjac Rockfist</h3>
+
+<p><b>参考图输入：</b>上传官方 Champions of Fenris 商品页中的 Arjac 图片，再上传自己的模型照片。</p>
+
+<pre><code class="lang-txt">角色变量：Arjac Rockfist，Wolf Guard 个人冠军，Logan Grimnar 的 personal champion。
+
+重点保留：官方模型的重型终结者甲、专属近战武器、巨大护盾或拳甲结构、狼团徽记和厚重护甲体量。用户实物若显示武器或护盾不同，以实物为准。
+
+渲染目标：比普通 Wolf Guard Terminator 更厚重、更靠近“移动堡垒”。冷灰蓝甲使用大块干净平涂，护盾和近战武器用黑铁与冷银硬边；皮毛和狼饰比 Logan 少，但骨白细节要清楚；暗红只放在小布带或护符上；冰蓝只做眼睛或符文。
+
+必须展示：护盾正面与背面、拳甲或锤头的材质差异、肩甲图案、膝甲、背包和底座积雪。多视角板中武器长度、护盾形状和头盔必须一致。
+
+不要：把 Arjac 画成普通盾牌 Terminator；给护盾增加没有实物依据的狼头；把冷钢画成金色；把盾面做成纯白。</code></pre>
+
+<p><b>Arjac Rockfist｜完整渲染</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_Arjac_Rockfist_render.png" alt="Champions_Arjac_Rockfist_render.png" loading="lazy"><figcaption>Champions_Arjac_Rockfist_render.png</figcaption></figure>
+
+<p><b>Arjac Rockfist｜六视角参考</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_Arjac_Rockfist_views.png" alt="Champions_Arjac_Rockfist_views.png" loading="lazy"><figcaption>Champions_Arjac_Rockfist_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />冷蓝灰甲面薄涂，接缝用深蓝灰。圆盾内外保留暗灰块面，锤头与盾缘按六视角图做黑铁和窄冷钢高光。狼牙从棕灰推到骨白，小布带点暗红，鞋边和岩石堆薄雪。 侧后方的生成细节以实物雕刻为准。</p>
+
+<h3 id="04c-wolf-guard-terminator-15-逐模型槽位提示词">04C｜Wolf Guard Terminator ×15：逐模型槽位提示词</h3>
+
+<p>15 个 Wolf Guard Terminator 没有官方逐个固定姓名。Codex 不应把一个官方产品图复制成 15 个不同角色。为每个实际模型建立一个槽位：WG-T01 到 WG-T15，每个槽位都必须输入该模型的实物照片和已装配武器。</p>
+
+<pre><code class="lang-txt">角色变量：Wolf Guard Terminator，槽位编号 WG-T01。
+
+先读取用户上传的 WG-T01 正面、左侧、右侧、背面和顶部照片，建立模型结构清单：头盔或裸头、左右肩甲、双手武器、背包、腰间装备、皮毛、护符、膝甲和底座。只渲染照片中真实存在的部件。
+
+渲染目标：这是 Logan Grimnar 与 Arjac Rockfist 率领的 Wolf Guard Terminator，但不是两位角色的复制品。冷灰蓝终结者甲；深灰蓝阴影；灰褐或冷灰皮毛；骨白狼牙与符文；黑铁武器；少量旧铜；一个小面积暗红识别点；蓝灰雪地底座。
+
+根据实物武器自动分支：
+- 近战武器：刀刃或斧刃使用冷钢反光，刃口窄亮，齿缝和柄根保持黑暗。
+- 链锯类：齿根深、齿尖亮，不能整把刷成银色。
+- 盾牌：盾面以冷灰蓝或暗灰为主体，徽记和边缘分开处理，不新增图案。
+- 枪械：外壳黑铁，枪口内部近黑，枪机和棱角才使用冷银高光。
+- 等离子或能量部件：只画冰蓝线圈和极小白芯，不给整只模型加蓝色光晕。
+
+输出要求：先生成 WG-T01 完整三维渲染板，再生成同一模型的 2×3 多视角板。图下方附一行短标签：ARMOUR、FUR、BONE、WEAPON、CLOTH、SNOW，并附一个“根据实物确认”的部件清单。
+
+不要：把 WG-T01 和其他槽位合并；根据规则资料猜装备；替换用户实际头部、武器、肩甲；复制 Logan 或 Arjac 的专属徽记；把 15 个模型做成完全相同的颜色和姿态。</code></pre>
+
+<p><b>批量使用方法：</b>复制上面的槽位提示词 15 次，只修改 WG-T01 到 WG-T15，并为每次输入对应实物照片。输出文件名建议为 <code>Champions_WG_T01_render.png</code> 和 <code>Champions_WG_T01_views.png</code>。</p>
+
+<p><b>WG-T01｜完整渲染</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T01_render.png" alt="Champions_WG_T01_render.png" loading="lazy"><figcaption>Champions_WG_T01_render.png</figcaption></figure>
+
+<p><b>WG-T01｜六视角参考</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T01_views.png" alt="Champions_WG_T01_views.png" loading="lazy"><figcaption>Champions_WG_T01_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />裸头长须、右臂突击炮、左臂动力拳套。甲面用冷蓝灰，肩甲保留狼徽，接缝压深蓝灰。灰褐毛皮刷浅灰毛尖，狼牙收骨白。突击炮炮口留近黑，冷钢限于外缘，胸徽用旧铜，腰布用暗红，地台点蓝灰雪。 侧后方的生成细节以实物雕刻为准。</p>
+
+<p>以下 14 个编号对照 Games Workshop 的单模、白底套装图和战场合照。每组第一张给施工配色，第二张并列可核对的官照、局部或同套板件装配图。图中标明地形遮挡和待实物确认的视角。</p>
+
+<p><b>WG-T02｜官模涂装参考</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T02_render.png" alt="Champions_WG_T02_render.png" loading="lazy"><figcaption>Champions_WG_T02_render.png</figcaption></figure>
+
+<p><b>可核对视角与局部</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T02_views.png" alt="Champions_WG_T02_views.png" loading="lazy"><figcaption>Champions_WG_T02_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />黑须遗物巨斧。横握长柄巨斧、黑长须、狼头兽皮罩、浮雕右膝。 盔甲接缝压深蓝灰，膝甲浮雕独立提冷钢。斧面黑铁，刃口提冷钢，蓝光留在斧纹里。 视角板收录该构筑的可核对官照。侧后与俯视的完整实拍仍需补充。</p>
+
+<p><a href="https://www.warhammer-community.com/en-gb/articles/terohgl0/logan-grimnar-leads-a-pack-of-space-wolf-reinforcements/" target="_blank" rel="noopener">官方样模图片</a></p>
+
+<p><b>WG-T03｜官模涂装参考</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T03_render.png" alt="Champions_WG_T03_render.png" loading="lazy"><figcaption>Champions_WG_T03_render.png</figcaption></figure>
+
+<p><b>可核对视角与局部</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T03_views.png" alt="Champions_WG_T03_views.png" loading="lazy"><figcaption>Champions_WG_T03_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />金辫须动力剑。浅金辫须、右手动力剑、左手风暴爆弹枪、左腰刀鞘。 胸口深蓝灰压线，左胫甲大面留中间色。剑脊留暗、刃口提冷钢。爆弹枪只点机匣硬边。 视角板收录该构筑的可核对官照。侧后与俯视的完整实拍仍需补充。</p>
+
+<p><a href="https://www.warhammer-community.com/en-gb/articles/terohgl0/logan-grimnar-leads-a-pack-of-space-wolf-reinforcements/" target="_blank" rel="noopener">官方样模图片</a></p>
+
+<p><b>WG-T04｜官模涂装参考</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T04_render.png" alt="Champions_WG_T04_render.png" loading="lazy"><figcaption>Champions_WG_T04_render.png</figcaption></figure>
+
+<p><b>可核对视角与局部</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T04_views.png" alt="Champions_WG_T04_views.png" loading="lazy"><figcaption>Champions_WG_T04_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />低举动力斧。短黑发、右手斜持动力斧、左手风暴爆弹枪、黄黑左膝纹。 用窄亮边勾正面装甲折角；左膝保留识别纹。斧刃只提最外缘。枪口近黑，棱角点冷银。 视角板收录该构筑的可核对官照。侧后与俯视的完整实拍仍需补充。</p>
+
+<p><a href="https://www.warhammer-community.com/en-gb/articles/terohgl0/logan-grimnar-leads-a-pack-of-space-wolf-reinforcements/" target="_blank" rel="noopener">官方样模图片</a></p>
+
+<p><b>WG-T05｜官模涂装参考</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T05_render.png" alt="Champions_WG_T05_render.png" loading="lazy"><figcaption>Champions_WG_T05_render.png</figcaption></figure>
+
+<p><b>可核对视角与局部</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T05_views.png" alt="Champions_WG_T05_views.png" loading="lazy"><figcaption>Champions_WG_T05_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />高举动力斧。剃侧裸头、牙饰项链、右手高举斧、左手风暴爆弹枪。 肩甲高点提亮，手臂内侧的管线保持暗色。斧凹纹只放少量冰蓝，枪口与弹匣内侧留黑。 视角板收录该构筑的可核对官照。侧后与俯视的完整实拍仍需补充。</p>
+
+<p><a href="https://www.warhammer-community.com/en-gb/articles/terohgl0/logan-grimnar-leads-a-pack-of-space-wolf-reinforcements/" target="_blank" rel="noopener">官方样模图片</a></p>
+
+<p><b>WG-T06｜官模涂装参考</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T06_render.png" alt="Champions_WG_T06_render.png" loading="lazy"><figcaption>Champions_WG_T06_render.png</figcaption></figure>
+
+<p><b>可核对视角与局部</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T06_views.png" alt="Champions_WG_T06_views.png" loading="lazy"><figcaption>Champions_WG_T06_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />深须风暴盾。深灰须、黑色右肩甲、右手前伸动力武器、左手圆盾正对前方。 右肩做深灰底，胸甲和胫甲保留冷蓝灰。盾心黑铁，浮雕冷钢，边框旧铜。长兵器沿刃提亮。 视角板收录该构筑的可核对官照。侧后与俯视的完整实拍仍需补充。</p>
+
+<p><a href="https://www.warhammer-community.com/en-gb/articles/rufkxsxw/sunday-preview-new-battleforce-boxes-muster-for-action/" target="_blank" rel="noopener">官方样模图片</a></p>
+
+<p><b>WG-T07｜官模涂装参考</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T07_render.png" alt="Champions_WG_T07_render.png" loading="lazy"><figcaption>Champions_WG_T07_render.png</figcaption></figure>
+
+<p><b>可核对视角与局部</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T07_views.png" alt="Champions_WG_T07_views.png" loading="lazy"><figcaption>Champions_WG_T07_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />侧盾高举斧。深肤色短发裸头、左手侧向圆盾、高举动力斧、有翼胸徽。 前臂与胸口用深蓝灰压线，亮边集中在盾对侧。盾缘旧铜，盾面仍深。斧钢与冰蓝纹路留清楚分界。 视角板收录该构筑的可核对官照。侧后与俯视的完整实拍仍需补充。</p>
+
+<p><a href="https://www.warhammer-community.com/en-gb/articles/rufkxsxw/sunday-preview-new-battleforce-boxes-muster-for-action/" target="_blank" rel="noopener">官方样模图片</a></p>
+
+<p><b>WG-T08｜官模涂装参考</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T08_render.png" alt="Champions_WG_T08_render.png" loading="lazy"><figcaption>Champions_WG_T08_render.png</figcaption></figure>
+
+<p><b>可核对视角与局部</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T08_views.png" alt="Champions_WG_T08_views.png" loading="lazy"><figcaption>Champions_WG_T08_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />兽皮双闪电爪。狼首兽皮罩、深须裸头、左右双闪电爪、右膝金属浮雕。 双拳外壳和胸甲统一偏冷，肘窝留深阴影。双爪根部压深钢，灰银提尖，冰蓝只点窄槽。 视角板收录该构筑的可核对官照。侧后与俯视的完整实拍仍需补充。</p>
+
+<p><a href="https://www.warhammer-community.com/en-gb/articles/rufkxsxw/sunday-preview-new-battleforce-boxes-muster-for-action/" target="_blank" rel="noopener">官方样模图片</a></p>
+
+<p><b>WG-T09｜官模涂装参考</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T09_render.png" alt="Champions_WG_T09_render.png" loading="lazy"><figcaption>Champions_WG_T09_render.png</figcaption></figure>
+
+<p><b>可核对视角与局部</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T09_views.png" alt="Champions_WG_T09_views.png" loading="lazy"><figcaption>Champions_WG_T09_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />红须剑盾。红棕长须、黑色右肩、右手动力剑、左手风暴盾。 黑肩用冷灰边，胫甲留较大的蓝灰主色。盾缘旧铜压暗，动力剑刃以冷钢细线收边。 视角板收录该构筑的可核对官照。侧后与俯视的完整实拍仍需补充。</p>
+
+<p><a href="https://www.warhammer-community.com/en-gb/articles/rufkxsxw/sunday-preview-new-battleforce-boxes-muster-for-action/" target="_blank" rel="noopener">官方样模图片</a></p>
+
+<p><b>WG-T10｜官模涂装参考</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T10_render.png" alt="Champions_WG_T10_render.png" loading="lazy"><figcaption>Champions_WG_T10_render.png</figcaption></figure>
+
+<p><b>可核对视角与局部</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T10_views.png" alt="Champions_WG_T10_views.png" loading="lazy"><figcaption>Champions_WG_T10_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />浅须高举斧盾。浅色长辫须、黑色右肩、右手高举动力斧、左手圆盾。 右肩深灰，前臂和膝甲只挑上方窄边。盾徽冷钢薄提，斧刃高光聚在切削边。 视角板收录该构筑的可核对官照。侧后与俯视的完整实拍仍需补充。</p>
+
+<p><a href="https://www.warhammer-community.com/en-gb/articles/rufkxsxw/sunday-preview-new-battleforce-boxes-muster-for-action/" target="_blank" rel="noopener">官方样模图片</a></p>
+
+<p><b>WG-T11｜官模涂装参考</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T11_render.png" alt="Champions_WG_T11_render.png" loading="lazy"><figcaption>Champions_WG_T11_render.png</figcaption></figure>
+
+<p><b>可核对视角与局部</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T11_views.png" alt="Champions_WG_T11_views.png" loading="lazy"><figcaption>Champions_WG_T11_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />黑肩短刃。黑色右肩有浅纹、右手短刃、左手风暴爆弹枪、窄长腰皮。 黑肩加窄淡灰边，胸甲和小腿用中间冷蓝灰。枪壳黑铁，枪口内暗。短刃提极窄冷钢亮线。 合照有地形遮挡。视角板附同套板件示意。侧后与俯视的完整实拍仍需补充。</p>
+
+<p><a href="https://www.warhammer-community.com/en-gb/articles/17yaxs02/new-battleforce-boxes-revealed-for-warhammer-40000/" target="_blank" rel="noopener">官方样模图片</a></p>
+
+<p><b>WG-T12｜官模涂装参考</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T12_render.png" alt="Champions_WG_T12_render.png" loading="lazy"><figcaption>Champions_WG_T12_render.png</figcaption></figure>
+
+<p><b>可核对视角与局部</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T12_views.png" alt="Champions_WG_T12_views.png" loading="lazy"><figcaption>Champions_WG_T12_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />盔面有翼胸徽。头盔、宽有翼胸徽、右手高举动力斧、左手风暴爆弹枪。 头盔口罩和护圈高光分开，留足面罩暗部。动力斧以黑铁打底，钢刃提单边亮线。 合照有地形遮挡。视角板附同套板件示意。侧后与俯视的完整实拍仍需补充。</p>
+
+<p><a href="https://www.warhammer-community.com/en-gb/articles/17yaxs02/new-battleforce-boxes-revealed-for-warhammer-40000/" target="_blank" rel="noopener">官方样模图片</a></p>
+
+<p><b>WG-T13｜官模涂装参考</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T13_render.png" alt="Champions_WG_T13_render.png" loading="lazy"><figcaption>Champions_WG_T13_render.png</figcaption></figure>
+
+<p><b>可核对视角与局部</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T13_views.png" alt="Champions_WG_T13_views.png" loading="lazy"><figcaption>Champions_WG_T13_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />金须遗物巨斧。金色长须、狼头兽皮罩、双手横握遗物巨斧，斧刃有部分落在邻近模型背景。 兽皮下方的肩甲保持深灰蓝，腿前片留冷灰亮边。斧面与刃分冷黑铁和窄冷钢，细节可对照同型斧部件。 合照有地形遮挡。视角板附同套板件示意。侧后与俯视的完整实拍仍需补充。</p>
+
+<p><a href="https://www.warhammer-community.com/en-gb/articles/17yaxs02/new-battleforce-boxes-revealed-for-warhammer-40000/" target="_blank" rel="noopener">官方样模图片</a></p>
+
+<p><b>WG-T14｜官模涂装参考</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T14_render.png" alt="Champions_WG_T14_render.png" loading="lazy"><figcaption>Champions_WG_T14_render.png</figcaption></figure>
+
+<p><b>可核对视角与局部</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T14_views.png" alt="Champions_WG_T14_views.png" loading="lazy"><figcaption>Champions_WG_T14_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />盔面牙链。头盔、牙饰项链、右手高举动力斧、左手风暴爆弹枪、右膝浮雕。 护圈外缘上亮、内幕留暗，胸前牙链与盔甲留分界。受光沿斧刃下部，枪口留最深暗，机匣提细线。 合照有地形遮挡。视角板附同套板件示意。侧后与俯视的完整实拍仍需补充。</p>
+
+<p><a href="https://www.warhammer-community.com/en-gb/articles/17yaxs02/new-battleforce-boxes-revealed-for-warhammer-40000/" target="_blank" rel="noopener">官方样模图片</a></p>
+
+<p><b>WG-T15｜官模涂装参考</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T15_render.png" alt="Champions_WG_T15_render.png" loading="lazy"><figcaption>Champions_WG_T15_render.png</figcaption></figure>
+
+<p><b>可核对视角与局部</b></p>
+
+<figure class="img"><img src="../assets/images/Champions_WG_T15_views.png" alt="Champions_WG_T15_views.png" loading="lazy"><figcaption>Champions_WG_T15_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />黑须突击炮。深灰黑须裸头、黑色右肩、右手突击炮、左手刻纹动力拳套。 拳套蓝灰面做窄边光，刻纹凹槽留深蓝灰。突击炮为黑铁，炮管棱边冷银，孔内深黑。 合照有地形遮挡。视角板附同套板件示意。侧后与俯视的完整实拍仍需补充。</p>
+
+<p><a href="https://www.warhammer-community.com/en-gb/articles/17yaxs02/new-battleforce-boxes-revealed-for-warhammer-40000/" target="_blank" rel="noopener">官方样模图片</a></p>
+
+<h2 id="05-太空野狼杀戮小队-狼侦察-wolf-scouts-逐角色图">05｜太空野狼杀戮小队：狼侦察（Wolf Scouts）逐角色图</h2>
+
+<p><b>专项施工直达（12/01）：</b> <a href="wolves-04b.html">04B｜狼团五项专项施工卡｜动力斧・动力剑・冷钢 NMM・冰蓝・装甲旧化</a>。含 25 格局部技术示意、库存配方及角色对应表；11/28 主甲路线不变，所有专项比例待试涂，原有逐角色图片保留。</p>
+
+<p>\<em>\</em>从这里开始：\<em>\</em>人形甲片统一按 <a href="wolves-04.html">04｜狼团 2026 圣诞包 × 狼侦查 Kill Team｜配色与施工卡（半成品）</a>：黑底留缝、Russ Grey 平涂、加白 2:1 大一点的干扫、1:1 小范围提亮。C58 狼灰只在一处试罩。武器近黑＋冷钢，皮毛冷灰褐，牙饰骨白，暗红只作小标记。芬里斯狼单独按毛皮分色。</p>
+
+<p>\<em>\</em>怎么用图：\<em>\</em>队长与芬里斯狼原有六角度涂装示意保留。其余六个构筑加上同一实体的成品正／侧／背照片，正面可能略偏正斜角。实拍来自 <a href="https://terminatortids.co.uk/gallery/40k/vlka-fenrykas/" target="_blank" rel="noopener">TerminatorTids 原作者的狼侦察相册</a>，用于辨认部件和涂装范围；它的黄肩章、红色等离子、武器和配件不一定与你相同。色号以本页配色卡为准，零件以你的棋子为准。原有官图与施工摘要保留作对照。</p>
+
+<h3 id="05a-芬里斯狼-fenrisian-wolf">05A｜芬里斯狼（Fenrisian Wolf）</h3>
+
+<p><b>照画配色：</b>不套人形甲方。毛根深灰褐，背脊和肩部顺毛扫中灰褐，CU107 灰白只提毛尖；牙、爪用骨色，眼睛可点琥珀。</p>
+
+<pre><code class="lang-txt">角色变量：Fenrisian Wolf，Wolf Scouts Kill Team 的必选四足成员。
+
+必须保留：用户实物中真实的狼体姿态、头部、牙齿、尾巴、腿部、毛流和底座结构。不要把狼画成坐骑、巨狼或带护甲的 Fenrisian Wolves 单位。
+
+渲染目标：狼群侦察队的前锋。毛皮使用冷灰褐到深灰褐渐层，背部和肩部受光，腹部、腿根、耳内和尾根更暗；牙齿与爪子使用骨白；眼睛可用很小的冰蓝或琥珀点光，但两只眼睛保持同一光向。底座是脏雪、岩石和少量脚印。
+
+输出正面 3/4 完整渲染图和同一只狼的 2×3 多视角板。多视角中保持同一毛色、姿态和底座，不把不同狼的官方图混成一只。
+
+不要：增加狼甲、鞍具、旗帜、金属项圈或额外符文；不要使用纯白狼毛；不要把雪画成狼毛的一部分。</code></pre>
+
+<p><b>Fenrisian Wolf｜完整渲染</b></p>
+
+<figure class="img"><img src="../assets/images/Fenrisian_Wolf_render.png" alt="Fenrisian_Wolf_render.png" loading="lazy"><figcaption>Fenrisian_Wolf_render.png</figcaption></figure>
+
+<p><b>Fenrisian Wolf｜六视角参考</b></p>
+
+<figure class="img"><img src="../assets/images/Fenrisian_Wolf_views.png" alt="Fenrisian_Wolf_views.png" loading="lazy"><figcaption>Fenrisian_Wolf_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />背脊和肩部用冷灰褐顺毛提亮，腹下、腿根和耳内压深灰褐。爪尖与牙齿收骨白，双眼用同样大小的琥珀点。岩石缝做湿泥，脚掌周围留碎脏雪。 侧后方的生成细节以实物雕刻为准。</p>
+
+<h3 id="05b-狼群队长-pack-leader">05B｜狼群队长（Pack Leader）</h3>
+
+<p><b>照画配色：</b>肩甲、胸甲用共通 Russ Grey；肩缘留短亮线。剑身黑铁、窄冷钢刃口，背部毛皮用冷灰褐，护符骨白，布片只点暗红。</p>
+
+<pre><code class="lang-txt">角色变量：Wolf Scout Pack Leader。
+
+必须保留：用户实际构筑的队长头部、power weapon、装备、背包和肩甲。视觉上比普通 Hunter 更有指挥者身份，但不增加王冠、披风或不在实物上的旗帜。
+
+渲染目标：冷灰蓝或深蓝灰侦查甲；灰褐皮毛；黑铁 power weapon；一个暗红识别点；冰蓝符文可少量出现。比其他 Wolf Scouts 亮半档，但明显暗于 Logan、Arjac 和圣诞包主力。
+
+多视角必须清楚显示队长武器、肩甲徽记、背包、腰间装备和靴底泥污。</code></pre>
+
+<p><b>Pack Leader｜完整渲染</b></p>
+
+<figure class="img"><img src="../assets/images/Pack_Leader_render.png" alt="Pack_Leader_render.png" loading="lazy"><figcaption>Pack_Leader_render.png</figcaption></figure>
+
+<p><b>Pack Leader｜六视角参考</b></p>
+
+<figure class="img"><img src="../assets/images/Pack_Leader_views.png" alt="Pack_Leader_views.png" loading="lazy"><figcaption>Pack_Leader_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />甲面用深蓝灰，肩缘做断续的冷灰高光。左手剑身用黑铁，刃口拉窄冷钢线。披毛用冷灰褐，护符提骨白，小布片点暗红。把脏雪和泥集中在靴底与踩踏处。 侧后方的生成细节以实物雕刻为准。</p>
+
+<h3 id="05c-持牙者-医疗专家-fangbearer">05C｜持牙者（医疗专家）（Fangbearer）</h3>
+
+<p>\<em>\</em>照画配色：\<em>\</em>用骨白点出牙饰或医疗件，细绑带用暗红；枪壳近黑、棱角冷钢。背包观察管口与挂件的分界，别把挂件整块刷成甲色。</p>
+
+<div class="columns"><div class="column"><img src="../assets/images/IMG_2031.jpeg" alt="持牙者（医疗专家） · 正／正斜（成品实拍）" loading="lazy"></div>
+<div class="column"><img src="../assets/images/IMG_2033.jpeg" alt="持牙者（医疗专家） · 侧面（成品实拍）" loading="lazy"></div>
+<div class="column"><img src="../assets/images/IMG_2036.jpeg" alt="持牙者（医疗专家） · 背面（成品实拍）" loading="lazy"></div></div>
+
+<pre><code class="lang-txt">角色变量：Wolf Scout Fangbearer，战地医护专家。
+
+必须保留：用户实物中的医护包、药剂、工具、针具、狼牙或医疗标记。不要凭空添加现代十字医疗符号。
+
+渲染目标：深冷灰侦查甲为主，医疗装备使用骨白、灰白和少量暗红绷带；药剂或仪器可以用极少冰蓝点光；皮革和帆布用棕灰区分。暗红必须集中在绷带、符带或小标记，不扩展成大面积红袍。
+
+输出必须展示医护装备的正面、侧面和背面位置，方便落笔。</code></pre>
+
+<p><b>Fangbearer｜官模涂装参考</b></p>
+
+<figure class="img"><img src="../assets/images/Wolf_Scouts_Fangbearer_render.png" alt="Wolf_Scouts_Fangbearer_render.png" loading="lazy"><figcaption>Wolf_Scouts_Fangbearer_render.png</figcaption></figure>
+
+<p><b>可核对视角与局部</b></p>
+
+<figure class="img"><img src="../assets/images/Wolf_Scouts_Fangbearer_views.png" alt="Wolf_Scouts_Fangbearer_views.png" loading="lazy"><figcaption>Wolf_Scouts_Fangbearer_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />人形构筑参考。保留举枪手、面罩和腰间装备。以骨白医疗器具和窄酒红绑带区分于其他侦查兵。 可见角度为棚拍正前斜视和官方场景照片，完整侧面、背面及俯视待实物确认。</p>
+
+<p><a href="https://assets.warhammer-community.com/eng_29-04_kt_teamrules_wolf_scout-98qutcyf0n-a3v14lxt0s.pdf" target="_blank" rel="noopener">Games Workshop 官模图册</a></p>
+
+<h3 id="05d-霜眼-射手-frosteye">05D｜霜眼（射手）（Frosteye）</h3>
+
+<p><b>照画配色：</b>长枪和瞄具用黑铁，枪口、镜筒内圈留暗；细刃边点冷钢。背包、腿甲继续用同一蓝灰；镜片只留一点冰蓝。改件以你的实物为准。</p>
+
+<div class="columns"><div class="column"><img src="../assets/images/IMG_2046.jpeg" alt="霜眼（射手） · 正／正斜（成品实拍）" loading="lazy"></div>
+<div class="column"><img src="../assets/images/IMG_2041.jpeg" alt="霜眼（射手） · 侧面（成品实拍）" loading="lazy"></div>
+<div class="column"><img src="../assets/images/IMG_2043.jpeg" alt="霜眼（射手） · 背面（成品实拍）" loading="lazy"></div></div>
+
+<pre><code class="lang-txt">角色变量：Wolf Scout Frosteye，marksman。
+
+必须保留：用户实际构筑的长程武器、瞄具、护目镜、伪装布和头部。不要把武器改成 Gunner 的 plasma gun。
+
+渲染目标：隐蔽优先。侦查甲使用最暗的一档蓝灰；伪装布为灰白、冷灰和褪蓝的不规则块面；瞄具和镜片用很小的冰蓝或冷白反光；枪械主体黑铁，刃口和瞄具边缘才亮。
+
+多视角重点展示：武器长度、枪口、瞄具、伪装布边界、背包和伏击姿态。不要给 Frosteye 加大面积发光或鲜红标记。</code></pre>
+
+<p><b>Frosteye｜官模涂装参考</b></p>
+
+<figure class="img"><img src="../assets/images/Wolf_Scouts_Frosteye_render.png" alt="Wolf_Scouts_Frosteye_render.png" loading="lazy"><figcaption>Wolf_Scouts_Frosteye_render.png</figcaption></figure>
+
+<p><b>可核对视角与局部</b></p>
+
+<figure class="img"><img src="../assets/images/Wolf_Scouts_Frosteye_views.png" alt="Wolf_Scouts_Frosteye_views.png" loading="lazy"><figcaption>Wolf_Scouts_Frosteye_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />替代构筑 · 与 Pack Leader 共享底身。枪身和瞄具保持暗哑。保留官方样模的长枪、伸出的左手与背包顶部装饰。 可见角度为棚拍正前斜视和官方场景照片，完整侧面、背面及俯视待实物确认。</p>
+
+<p><a href="https://assets.warhammer-community.com/eng_29-04_kt_teamrules_wolf_scout-98qutcyf0n-a3v14lxt0s.pdf" target="_blank" rel="noopener">Games Workshop 官模图册</a></p>
+
+<h3 id="05e-枪手-等离子-gunner">05E｜枪手（等离子）（Gunner）</h3>
+
+<p><b>照画配色：</b>枪壳用黑铁，线圈用深蓝→浅冰蓝，最亮只碰凸条；图中的红色线圈是作者个人配色，不照搬。背包排气口留黑，外缘少量冷钢。</p>
+
+<div class="columns"><div class="column"><img src="../assets/images/IMG_1954.jpeg" alt="枪手（等离子） · 正／正斜（成品实拍）" loading="lazy"></div>
+<div class="column"><img src="../assets/images/IMG_1952.jpeg" alt="枪手（等离子） · 侧面（成品实拍）" loading="lazy"></div>
+<div class="column"><img src="../assets/images/IMG_1950.jpeg" alt="枪手（等离子） · 背面（成品实拍）" loading="lazy"></div></div>
+
+<pre><code class="lang-txt">角色变量：Wolf Scout Gunner，plasma gun specialist。
+
+必须保留：用户实物的 plasma gun、散热结构、弹匣、背包、头部和手臂姿态。不要替换成 Frosteye 的长枪或 Trapmaster 的 plasma pistol。
+
+渲染目标：侦查甲暗蓝灰；plasma gun 枪体黑铁；线圈和散热槽用冰蓝渐变，核心近白但面积极小；能量光只影响枪械旁边最近的甲片，不做全身 OSL。
+
+多视角必须清楚显示枪管、线圈、散热口和背部电源或弹药连接。枪口内部保持暗。</code></pre>
+
+<p><b>Gunner｜官模涂装参考</b></p>
+
+<figure class="img"><img src="../assets/images/Wolf_Scouts_Gunner_render.png" alt="Wolf_Scouts_Gunner_render.png" loading="lazy"><figcaption>Wolf_Scouts_Gunner_render.png</figcaption></figure>
+
+<p><b>可核对视角与局部</b></p>
+
+<figure class="img"><img src="../assets/images/Wolf_Scouts_Gunner_views.png" alt="Wolf_Scouts_Gunner_views.png" loading="lazy"><figcaption>Wolf_Scouts_Gunner_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />人形构筑参考。保留双手抱枪和原散热结构。冰蓝集中在线圈和最靠近线圈的金属边。 可见角度为棚拍正前斜视和官方场景照片，完整侧面、背面及俯视待实物确认。</p>
+
+<p><a href="https://assets.warhammer-community.com/eng_29-04_kt_teamrules_wolf_scout-98qutcyf0n-a3v14lxt0s.pdf" target="_blank" rel="noopener">Games Workshop 官模图册</a></p>
+
+<h3 id="05f-陷阱专家-trapmaster">05F｜陷阱专家（Trapmaster）</h3>
+
+<p><b>照画配色：</b>圆形地雷保留暗铁外壳，轮缘少量冷钢，现有扣件才点旧铜。背部腰包用暗棕，甲缝留深色。</p>
+
+<div class="columns"><div class="column"><img src="../assets/images/IMG_1955.jpeg" alt="陷阱专家 · 正／正斜（成品实拍）" loading="lazy"></div>
+<div class="column"><img src="../assets/images/IMG_1957.jpeg" alt="陷阱专家 · 侧面（成品实拍）" loading="lazy"></div>
+<div class="column"><img src="../assets/images/IMG_1959.jpeg" alt="陷阱专家 · 背面（成品实拍）" loading="lazy"></div></div>
+
+<pre><code class="lang-txt">角色变量：Wolf Scout Trapmaster，携带 haywire mine 与 plasma pistol 的爆破专家。
+
+必须保留：用户实物的 haywire mine、plasma pistol、爆破工具、线缆、腰包和布带。不要凭空增加大型炸药箱或机械无人机。
+
+渲染目标：暗蓝灰侦查甲；haywire mine 使用黑铁、旧铜和少量冰蓝电弧；plasma pistol 使用黑铁与冰蓝线圈；工具袋使用灰褐皮革；红色只留在安全标记、布带或一个小警示点。
+
+多视角重点展示地雷如何固定、线缆走向、手枪位置和背包装备。电弧要少，不能遮住模型结构。</code></pre>
+
+<p><b>Trapmaster｜官模涂装参考</b></p>
+
+<figure class="img"><img src="../assets/images/Wolf_Scouts_Trapmaster_render.png" alt="Wolf_Scouts_Trapmaster_render.png" loading="lazy"><figcaption>Wolf_Scouts_Trapmaster_render.png</figcaption></figure>
+
+<p><b>可核对视角与局部</b></p>
+
+<figure class="img"><img src="../assets/images/Wolf_Scouts_Trapmaster_views.png" alt="Wolf_Scouts_Trapmaster_views.png" loading="lazy"><figcaption>Wolf_Scouts_Trapmaster_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />人形构筑参考。保留圆形地雷外壳、腰包和空出的手势。仅用现有细节区分黑铁和旧铜。 可见角度为棚拍正前斜视和官方场景照片，完整侧面、背面及俯视待实物确认。</p>
+
+<p><a href="https://assets.warhammer-community.com/eng_29-04_kt_teamrules_wolf_scout-98qutcyf0n-a3v14lxt0s.pdf" target="_blank" rel="noopener">Games Workshop 官模图册</a></p>
+
+<h3 id="05g-符文祭司斯卡尔德-rune-priest-skjald">05G｜符文祭司斯卡尔德（Rune Priest Skjald）</h3>
+
+<p><b>照画配色：</b>法杖的骨饰用棕灰阴影→Ionrach Skin→Flayed One Flesh，杖柄深棕；符文用冰蓝小亮点即可，别把大面积甲片做成发光。</p>
+
+<div class="columns"><div class="column"><img src="../assets/images/IMG_2022.jpeg" alt="符文祭司斯卡尔德 · 正／正斜（成品实拍）" loading="lazy"></div>
+<div class="column"><img src="../assets/images/IMG_2016.jpeg" alt="符文祭司斯卡尔德 · 侧面（成品实拍）" loading="lazy"></div>
+<div class="column"><img src="../assets/images/IMG_2017.jpeg" alt="符文祭司斯卡尔德 · 背面（成品实拍）" loading="lazy"></div></div>
+
+<pre><code class="lang-txt">角色变量：Rune Priest Skjald，Wolf Scouts 的 Rune Priest / psyker。
+
+必须保留：用户实物的符文石、法器、披肩、头部、护符和装备。不要把他改成 Logan、普通 Librarian 或增加悬浮法阵。
+
+渲染目标：暗蓝灰侦查甲与灰褐皮毛为主体；符文石使用骨白、冰蓝和少量暗红刻痕；Elemental Storm 表现为小范围冷蓝雾、碎雪和符文光，不覆盖模型，不生成巨型闪电背景。法器材质与盔甲分开，符文亮点集中在石头和手部附近。
+
+多视角必须显示符文石、法器、背包、披肩和脚下雪地。保持暗部足够多，让 Rune Priest 仍然像雪线侦查兵。</code></pre>
+
+<p><b>Rune Priest Skjald｜官模涂装参考</b></p>
+
+<figure class="img"><img src="../assets/images/Wolf_Scouts_Rune_Priest_Skjald_render.png" alt="Wolf_Scouts_Rune_Priest_Skjald_render.png" loading="lazy"><figcaption>Wolf_Scouts_Rune_Priest_Skjald_render.png</figcaption></figure>
+
+<p><b>可核对视角与局部</b></p>
+
+<figure class="img"><img src="../assets/images/Wolf_Scouts_Rune_Priest_Skjald_views.png" alt="Wolf_Scouts_Rune_Priest_Skjald_views.png" loading="lazy"><figcaption>Wolf_Scouts_Rune_Priest_Skjald_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />备选装备需核对 · 与 Pack Leader 共用背包部件。保留骸骨法杖、护符与掌中符文。与 Pack Leader 同盒装配时，先核对可替换的背包部件。 可见角度为棚拍正前斜视和官方场景照片，完整侧面、背面及俯视待实物确认。</p>
+
+<p><a href="https://assets.warhammer-community.com/eng_29-04_kt_teamrules_wolf_scout-98qutcyf0n-a3v14lxt0s.pdf" target="_blank" rel="noopener">Games Workshop 官模图册</a></p>
+
+<h3 id="05h-猎手-hunter">05H｜猎手（Hunter）</h3>
+
+<p><b>照画配色：</b>等离子手枪黑铁壳＋冰蓝线圈；刀刃冷钢，刀鞘和腰包暗棕；只留一个小暗红识别点。图片是其中一种装备组合，照自己的配件分色。</p>
+
+<div class="columns"><div class="column"><img src="../assets/images/IMG_2023.jpeg" alt="猎手 · 正／正斜（成品实拍）" loading="lazy"></div>
+<div class="column"><img src="../assets/images/IMG_2025.jpeg" alt="猎手 · 侧面（成品实拍）" loading="lazy"></div>
+<div class="column"><img src="../assets/images/IMG_2027.jpeg" alt="猎手 · 背面（成品实拍）" loading="lazy"></div></div>
+
+<pre><code class="lang-txt">角色变量：Wolf Scout Hunter，基础侦查兵 / trooper。
+
+必须保留：用户实物的头部、plasma pistol、近战武器、腰包、布料和肩甲。Hunter 可以重复构筑，但每个实际模型必须以自己的照片为准。
+
+渲染目标：最朴素、最适合批量参考的 Wolf Scout。深蓝灰侦查甲、冷灰伪装布、黑铁 plasma pistol、灰褐皮革和一个暗红识别点。冰蓝只放在线圈和眼睛。不要给 Hunter 增加 Pack Leader 的 power weapon、Fangbearer 的医护包或 Trapmaster 的地雷。
+
+输出正面 3/4、背面 3/4 和完整 2×3 多视角板。重点显示基础装备如何在不同角度保持一致。</code></pre>
+
+<p><b>Hunter｜官模涂装参考</b></p>
+
+<figure class="img"><img src="../assets/images/Wolf_Scouts_Hunter_render.png" alt="Wolf_Scouts_Hunter_render.png" loading="lazy"><figcaption>Wolf_Scouts_Hunter_render.png</figcaption></figure>
+
+<p><b>可核对视角与局部</b></p>
+
+<figure class="img"><img src="../assets/images/Wolf_Scouts_Hunter_views.png" alt="Wolf_Scouts_Hunter_views.png" loading="lazy"><figcaption>Wolf_Scouts_Hunter_views.png</figcaption></figure>
+
+<p><b>涂装施工摘要</b><br />替代构筑 · 需核对共享的底身与背包。用同一套暗蓝灰侦查甲。把色差留给等离子线圈、皮革、刀刃与一处小识别点。 可见角度为棚拍正前斜视和官方场景照片，完整侧面、背面及俯视待实物确认。</p>
+
+<p><a href="https://assets.warhammer-community.com/eng_29-04_kt_teamrules_wolf_scout-98qutcyf0n-a3v14lxt0s.pdf" target="_blank" rel="noopener">Games Workshop 官模图册</a></p>
+
+<h2 id="06-wolf-scouts-实际构筑注意事项">06｜Wolf Scouts 实际构筑注意事项</h2>
+
+<p>官方规则文章列出 7 个专家名称，但实体盒只有 5 名人形槽位。Codex 可以为 7 个专家都生成“角色参考卡”，但最终实物文章只能把用户实际装出的 5 名专家写成成品记录；未装出的专家应标记为“替代构筑参考”。</p>
+
+<p>建议的 6 模型参考批次：</p>
+
+<ol>
+<li>Fenrisian Wolf：固定实体模型。</li>
+<li>Pack Leader：建议作为第一名人形测试模型。</li>
+<li>Fangbearer：测试医疗装备材质。</li>
+<li>Frosteye：测试伪装和长枪。</li>
+<li>Gunner：测试冰蓝 plasma gun。</li>
+<li>其余一个人形槽位从 Trapmaster、Rune Priest Skjald 或 Hunter 中按你的实际装配选择。</li>
+</ol>
+
+<p><b>本次涂装示例的五个人形槽位</b><br />Pack Leader、Fangbearer、Gunner、Rune Priest Skjald、Trapmaster，另加 Fenrisian Wolf。Frosteye 与 Pack Leader 共用底身，Hunter 为通用替代构筑。Skjald 与 Pack Leader 共用饰毛背包零件，同盒制作请按手册选择另一款背包模块。</p>
+
+<p><a href="https://taleofpainters.com/2025/11/review-kill-team-dead-silence/" target="_blank" rel="noopener">装配板件对照</a></p>
+
+<h2 id="07-每个角色必须产出的文件">07｜每个角色必须产出的文件</h2>
+
+<p>每个实际模型都要产出以下两张图：</p>
+
+<ul>
+<li><code>角色名_render.png</code>：单模型三维渲染示意图，显示最终目标色、材质和底座。</li>
+<li><code>角色名_views.png</code>：同一模型 2×3 多视角图，正面、左右前 3/4、左右侧面、背面。</li>
+</ul>
+
+<p>每个角色还要附一段纯文本施工摘要：</p>
+
+<pre><code class="lang-txt">角色：
+模型结构确认：
+盔甲：阴影 / 主色 / 高光
+皮毛：阴影 / 主色 / 毛尖
+骨饰：阴影 / 主色 / 尖端
+武器：黑铁、冷钢或能量件
+布料：颜色与高光范围
+识别点：
+底座：
+仍需用户实物确认：</code></pre>
+
+<h2 id="08-统一负面提示词">08｜统一负面提示词</h2>
+
+<pre><code class="lang-txt">negative prompt:
+wrong Warhammer faction, wrong kit, generic Space Marine, generic Viking armour, different head, different weapon, extra weapon, missing weapon, duplicated weapon, invented shoulder pad, invented cloak, invented banner, invented pet, extra wolf, merged miniatures, fused hands, missing fingers, extra fingers, melted face, oversized snow, pure white armour, neon red Christmas palette, green and red full-body costume, glossy plastic, airbrush glow covering details, excessive OSL, unreadable armour panels, random runes, random text, fake rules card, wrong scale, different pose between views, inconsistent base, mirrored equipment, different miniature in the rear view, cropped feet, hidden backpack, hidden weapon, low detail, blurry edges, photorealistic human, cartoon style</code></pre>
+
+<h2 id="09-给-codex-的执行顺序">09｜给 Codex 的执行顺序</h2>
+
+<ol>
+<li>先上传官方商品页截图和用户实物照片，不要只给文字提示。</li>
+<li>先生成 Logan、Arjac、一个 Wolf Guard Terminator、Fenrisian Wolf、Pack Leader 五个测试对象。</li>
+<li>确认“同一模型多视角不变”后，再复制 Wolf Guard Terminator 槽位到 WG-T01–WG-T15。</li>
+<li>按用户实际装配选择 Wolf Scouts 的 5 名人形，不把 7 个专家全部当作实际库存。</li>
+<li>完成渲染后，把角色名、实际武器、头部和仍需确认的角度回填到主图鉴。</li>
+</ol>
+
+<aside class="callout callout-yellow_bg"><span class="callout-icon">⚠️</span><div>官方图可以用于确认整体色块、材质和模型雕刻，但不能代替用户实物照片。特别是 15 个 Wolf Guard Terminator 和 Wolf Scouts 的不同专家构筑，必须以实际装配后的模型为最终依据。</div></aside>
+
+<h2 id="10-官方参考链接清单">10｜官方参考链接清单</h2>
+
+<ul>
+<li><a href="https://www.warhammer.com/en-WW/shop/space-wolves-champions-of-fenris-2026" target="_blank" rel="noopener">Champions of Fenris 官方商品页</a></li>
+<li><a href="https://www.warhammer-community.com/en-gb/articles/17yaxs02/new-battleforce-boxes-revealed-for-warhammer-40000/" target="_blank" rel="noopener">Champions of Fenris 官方 Battleforce 公告</a></li>
+<li><a href="https://www.warhammer.com/en-US/shop/kill-team-wolf-scouts-2026" target="_blank" rel="noopener">Wolf Scouts 官方商品页</a></li>
+<li><a href="https://www.warhammer-community.com/en-gb/articles/9id9frjk/kill-team-dead-silence-wolf-scouts-command-mystical-storms-to-hunt-their-prey/" target="_blank" rel="noopener">Wolf Scouts 专家与 Elemental Storm 官方文章</a></li>
+<li><a href="https://www.warhammer-community.com/en-gb/articles/9lj8ew6i/starting-a-space-wolves-army-in-warhammer-40000-everything-you-need-to-know-from-painting-to-lore/" target="_blank" rel="noopener">Space Wolves 官方涂装与背景文章</a></li>
+<li><a href="https://paint.warhammer.com/" target="_blank" rel="noopener">Citadel Colour 官方 Paint Warhammer</a></li>
+</ul>
+
+<p><a href="wolves-04b.html">04B｜狼团五项专项施工卡｜动力斧・动力剑・冷钢 NMM・冰蓝・装甲旧化</a></p>
+<p class="footer-note">私有笔记站点 · 内容忠实于 Notion 原文，未改写数字/色号/结论。更新请告知助手推送。</p>
+</main>
+
+</body>
+</html>

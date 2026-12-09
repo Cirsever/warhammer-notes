@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codex 涂装生成 Prompt · 战锤笔记</title>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="site"><div class="inner"><a class="brand" href="../index.html">战锤笔记</a><nav><a href="../index.html">首页</a><a href="../index.html#sec-army">军表</a><a href="../index.html#sec-paint-scheme">涂装</a><a href="../index.html#sec-paints">颜料</a><a href="../index.html#sec-works">作品</a></nav></div></header>
+<main class="wrap">
+<h1>Codex 涂装生成 Prompt</h1>
+<div class="meta">来源：<a href="https://app.notion.com/p/426df2a9f05781c8a94ad308ba000967?pvs=204" target="_blank" rel="noopener">Notion 原文</a> · Notion 最后编辑：2026-11-28 12:01（Asia/Shanghai） · 本站整理日期：2026-12-09（Asia/Shanghai）</div>
+<nav class="toc"><h2>本页目录</h2><ol><li class="toc-h2"><a href="#调用方式">调用方式</a></li><li class="toc-h2"><a href="#通用-prompt-可直接复制">通用 Prompt（可直接复制）</a></li><li class="toc-h2"><a href="#太空野狼原始工作包-保留原提示词作为案例">太空野狼原始工作包｜保留原提示词作为案例</a></li><li class="toc-h3"><a href="#02-给-codex-的总规则">02｜给 Codex 的总规则</a></li><li class="toc-h3"><a href="#03-统一配色变量">03｜统一配色变量</a></li><li class="toc-h3"><a href="#04a-logan-grimnar">04A｜Logan Grimnar</a></li><li class="toc-h3"><a href="#04b-arjac-rockfist">04B｜Arjac Rockfist</a></li><li class="toc-h3"><a href="#04c-wolf-guard-terminator-15-逐模型槽位提示词">04C｜Wolf Guard Terminator ×15：逐模型槽位提示词</a></li><li class="toc-h3"><a href="#05a-芬里斯狼-fenrisian-wolf">05A｜芬里斯狼（Fenrisian Wolf）</a></li><li class="toc-h3"><a href="#05b-狼群队长-pack-leader">05B｜狼群队长（Pack Leader）</a></li><li class="toc-h3"><a href="#05c-持牙者-医疗专家-fangbearer">05C｜持牙者（医疗专家）（Fangbearer）</a></li><li class="toc-h3"><a href="#05d-霜眼-射手-frosteye">05D｜霜眼（射手）（Frosteye）</a></li><li class="toc-h3"><a href="#05e-枪手-等离子-gunner">05E｜枪手（等离子）（Gunner）</a></li><li class="toc-h3"><a href="#05f-陷阱专家-trapmaster">05F｜陷阱专家（Trapmaster）</a></li><li class="toc-h3"><a href="#05g-符文祭司斯卡尔德-rune-priest-skjald">05G｜符文祭司斯卡尔德（Rune Priest Skjald）</a></li><li class="toc-h3"><a href="#05h-猎手-hunter">05H｜猎手（Hunter）</a></li><li class="toc-h3"><a href="#07-每个角色必须产出的文件">07｜每个角色必须产出的文件</a></li><li class="toc-h3"><a href="#08-统一负面提示词">08｜统一负面提示词</a></li><li class="toc-h2"><a href="#狼团原项目的执行顺序">狼团原项目的执行顺序</a></li></ol></nav><h2 id="调用方式">调用方式</h2>
+
+<p>开新项目时，把下面的「通用 Prompt」、该模型的实物图、准确的盒名／角色、当次敲定的配色和现有颜料一起交给 Codex。旧狼团示例只用于参考结构，不继承配色或漆号。用户只给一个角度时，保留单角度成品图，不补造其他角度。</p>
+
+<h2 id="通用-prompt-可直接复制">通用 Prompt（可直接复制）</h2>
+
+<pre><code class="lang-txt">任务：为【套装／阵营＋中文角色名（English name）】制作一份我能照着手涂的成品参考。
+输入：【该棋子的实物正／侧／背照片】【同款官方链接或图片】【用户确认的涂装方案、底漆及已有色号】【输出目的地】。
+
+1. 一只棋子一份参考。不改变实物的雕刻、姿势、头部、武器、肩甲、附件和底座；官方图是校对，不覆盖用户实际装配。缺角度就标待实物确认，不用别的棋子或臆造细节补上。只有单面参考时，先输出这个角度。
+2. 有足够图时出同一棋子的涂装正／侧／背，尺幅和光照一致，优先看得清部件。需要时可扩到六视角。只输出已涂装参考，不放白模、无关素材或纯文字页。注明是 AI 涂装示意、成品实拍还是官涂参考。
+3. 对应部位给短配方：阴影→主色→高光，写实际色号（如果已核实）、涂在什么位置、下一层收在哪。未确认的色号或干色标待试，不做已验证宣称。技法图每阶段要展示覆盖区或涂笔落点真的改变，不用只调整透明度替代步骤；NMM 指明暗邻亮位置，柔化色带说明薄罩染落点。
+4. 批量前先验一只：确认图里三面确是同一棋子、部件不走样、色区能在图上对上。通过后逐只生成，文件名带套装／角色／角度。回填涂装图和配方，将具体图或施工页加入 Notion「涂装直达清单」；生产提示词留在 AI 工具箱。</code></pre>
+
+<h2 id="太空野狼原始工作包-保留原提示词作为案例">太空野狼原始工作包｜保留原提示词作为案例</h2>
+
+<p>以下保留 04A 的全部 15 段原始提示词，包括项目专属色板与文件命名。11 月 28 日 Wolf Scouts 人形黑底＋Russ Grey 实操以施工卡为准；下列旧生成色板不是当前实涂记录。</p>
+
+<p>来源：<a href="wolves-04a.html">04A｜Codex 逐角色渲染提示词工作包｜Champions of Fenris × Wolf Scouts</a>。</p>
+
+<h3 id="02-给-codex-的总规则">02｜给 Codex 的总规则</h3>
+
+<pre><code class="lang-txt">你是 Warhammer 40,000 微缩模型渲染参考图制作助手。
+
+任务：根据用户上传的该模型实物照片、官方产品图和角色卡，生成一张“可直接指导手涂”的完整渲染示意图，并生成一张同一模型的多视角参考图。
+
+必须保留：原始 Games Workshop 雕刻、模型比例、头部、肩甲、披风、皮毛、狼饰、武器、弹匣、背包、符文和所有用户实物中可见的装备。不要发明新武器，不要把别的角色的装备移植过来，不要把不同模型融合成一只。
+
+视觉体系：Space Wolves 冷灰蓝动力甲；暗灰蓝阴影；灰褐或冷灰皮毛；骨白牙齿与饰物；黑铁武器；少量旧铜；暗红识别色；冰蓝符文或能量点光。圣诞包主力比 Wolf Scouts 明亮半档，Wolf Scouts 更暗、更脏、更接近雪线行动。
+
+涂装必须能落到模型表面：清晰显示阴影区、主色区、窄边高光、金属材质、皮毛方向、骨色层次、红色识别点和雪地旧化。不要使用不可执行的空气刷大光晕，不要把所有边缘描成纯白，不要把整件模型做成发光雕像。
+
+构图 1：单模型完整渲染板。模型站在蓝灰雪地底座上，三分之四正面，完整显示头部、武器、肩甲、皮毛和底座。纯净中性浅灰背景，均匀漫射光，左前上方主光，右后方弱冷光，足够看清暗灰蓝盔甲。
+
+构图 2：同一模型多视角板。严格保持同一个模型和同一套涂装，按 2×3 排列：正面、左前 3/4、右前 3/4、左侧、右侧、背面。每个角度模型大小一致，底座高度一致，背景一致。不要把不同姿态、不同武器或不同头盔混进多视角板。
+
+在图中用小型、克制的英文标签标注材质：ARMOUR、FUR、BONE、WEAPON、CLOTH、SNOW。不要添加长段落，不要添加规则数据，不要添加无关的军徽文字。
+
+输出两张图：
+1. 完整三维渲染示意图，适合看整体配色和材质；
+2. 多视角参考图，适合看正面、侧面、背面和顶部细节。
+
+如果用户实物照片与官方参考图冲突，以用户实物照片为准；如果照片没有显示某个角度，不要补造该角度的装备，标记为“需实物确认”。</code></pre>
+
+<h3 id="03-统一配色变量">03｜统一配色变量</h3>
+
+<pre><code class="lang-txt">配色执行：
+- 动力甲主色：冷灰蓝；阴影保留接近黑色的深灰蓝；受光面用较浅冷灰；最高转角只用少量灰白。
+- 主力盔甲比 Wolf Scouts 亮半档；Wolf Scouts 的阴影面积更大，边缘高光更破碎。
+- 皮毛：主力使用暖灰褐或中性灰褐；Wolf Scouts 使用更冷、更脏的灰褐。顺着毛流表现，不画成平滑塑料。
+- 骨饰、狼牙和符文骨片：棕灰阴影 → 骨白主色 → 浅骨色尖端；尖端不全部纯白。
+- 武器：黑铁或冷钢；枪口、链齿缝和装甲接缝保持暗，不用整块亮银。
+- 织物：深酒红或暗红作为节庆与队伍识别色，面积小而集中；绿色只允许出现在极少量松枝、绳结或自由装饰。
+- 金属装饰：旧铜或暗金，只用于铃铛、扣件、徽章、符牌和少量饰边。
+- 能量：冰蓝，只用于眼睛、符文、等离子和少量设备；不做大面积蓝色光晕。
+- 底座：蓝灰雪地、黑褐岩石；主力雪更干净，侦查雪混合泥污和鞋印。</code></pre>
+
+<h3 id="04a-logan-grimnar">04A｜Logan Grimnar</h3>
+
+<pre><code class="lang-txt">角色变量：Logan Grimnar，Great Wolf，Champions of Fenris 战团领袖。
+
+重点保留：官方模型的巨大身形、战斗姿态、长柄武器、战团领袖装备、狼皮、毛皮边缘、符文和肩甲徽记。以用户实物为准，不把其他 Wolf Guard Terminator 的装备移植给他。
+
+渲染目标：他是整套圣诞包的视觉中心，比普通 Wolf Guard Terminator 更亮、更复杂、更有旧王者气质。冷灰蓝终结者甲作为大面积主体；深灰蓝压入甲片接缝；狼皮使用灰褐到骨白毛尖；武器做黑铁与冷银边缘；徽记和金属装饰使用旧铜或暗金；暗红只作为很小的誓带或识别色。
+
+必须展示：完整的狼皮方向、肩甲和胸甲徽记、武器前后两面、腿甲高光、背面装备、底座雪层和所有可见骨饰。多视角板必须是同一把武器、同一头部、同一套肩甲。
+
+不要：把 Logan 画成普通无皮毛 Terminator；增加王座、狼坐骑、额外旗帜或新的宠物；使用鲜艳圣诞红绿；让金属和雪把冷灰蓝甲完全盖住。</code></pre>
+
+<h3 id="04b-arjac-rockfist">04B｜Arjac Rockfist</h3>
+
+<pre><code class="lang-txt">角色变量：Arjac Rockfist，Wolf Guard 个人冠军，Logan Grimnar 的 personal champion。
+
+重点保留：官方模型的重型终结者甲、专属近战武器、巨大护盾或拳甲结构、狼团徽记和厚重护甲体量。用户实物若显示武器或护盾不同，以实物为准。
+
+渲染目标：比普通 Wolf Guard Terminator 更厚重、更靠近“移动堡垒”。冷灰蓝甲使用大块干净平涂，护盾和近战武器用黑铁与冷银硬边；皮毛和狼饰比 Logan 少，但骨白细节要清楚；暗红只放在小布带或护符上；冰蓝只做眼睛或符文。
+
+必须展示：护盾正面与背面、拳甲或锤头的材质差异、肩甲图案、膝甲、背包和底座积雪。多视角板中武器长度、护盾形状和头盔必须一致。
+
+不要：把 Arjac 画成普通盾牌 Terminator；给护盾增加没有实物依据的狼头；把冷钢画成金色；把盾面做成纯白。</code></pre>
+
+<h3 id="04c-wolf-guard-terminator-15-逐模型槽位提示词">04C｜Wolf Guard Terminator ×15：逐模型槽位提示词</h3>
+
+<pre><code class="lang-txt">角色变量：Wolf Guard Terminator，槽位编号 WG-T01。
+
+先读取用户上传的 WG-T01 正面、左侧、右侧、背面和顶部照片，建立模型结构清单：头盔或裸头、左右肩甲、双手武器、背包、腰间装备、皮毛、护符、膝甲和底座。只渲染照片中真实存在的部件。
+
+渲染目标：这是 Logan Grimnar 与 Arjac Rockfist 率领的 Wolf Guard Terminator，但不是两位角色的复制品。冷灰蓝终结者甲；深灰蓝阴影；灰褐或冷灰皮毛；骨白狼牙与符文；黑铁武器；少量旧铜；一个小面积暗红识别点；蓝灰雪地底座。
+
+根据实物武器自动分支：
+- 近战武器：刀刃或斧刃使用冷钢反光，刃口窄亮，齿缝和柄根保持黑暗。
+- 链锯类：齿根深、齿尖亮，不能整把刷成银色。
+- 盾牌：盾面以冷灰蓝或暗灰为主体，徽记和边缘分开处理，不新增图案。
+- 枪械：外壳黑铁，枪口内部近黑，枪机和棱角才使用冷银高光。
+- 等离子或能量部件：只画冰蓝线圈和极小白芯，不给整只模型加蓝色光晕。
+
+输出要求：先生成 WG-T01 完整三维渲染板，再生成同一模型的 2×3 多视角板。图下方附一行短标签：ARMOUR、FUR、BONE、WEAPON、CLOTH、SNOW，并附一个“根据实物确认”的部件清单。
+
+不要：把 WG-T01 和其他槽位合并；根据规则资料猜装备；替换用户实际头部、武器、肩甲；复制 Logan 或 Arjac 的专属徽记；把 15 个模型做成完全相同的颜色和姿态。</code></pre>
+
+<h3 id="05a-芬里斯狼-fenrisian-wolf">05A｜芬里斯狼（Fenrisian Wolf）</h3>
+
+<pre><code class="lang-txt">角色变量：Fenrisian Wolf，Wolf Scouts Kill Team 的必选四足成员。
+
+必须保留：用户实物中真实的狼体姿态、头部、牙齿、尾巴、腿部、毛流和底座结构。不要把狼画成坐骑、巨狼或带护甲的 Fenrisian Wolves 单位。
+
+渲染目标：狼群侦察队的前锋。毛皮使用冷灰褐到深灰褐渐层，背部和肩部受光，腹部、腿根、耳内和尾根更暗；牙齿与爪子使用骨白；眼睛可用很小的冰蓝或琥珀点光，但两只眼睛保持同一光向。底座是脏雪、岩石和少量脚印。
+
+输出正面 3/4 完整渲染图和同一只狼的 2×3 多视角板。多视角中保持同一毛色、姿态和底座，不把不同狼的官方图混成一只。
+
+不要：增加狼甲、鞍具、旗帜、金属项圈或额外符文；不要使用纯白狼毛；不要把雪画成狼毛的一部分。</code></pre>
+
+<h3 id="05b-狼群队长-pack-leader">05B｜狼群队长（Pack Leader）</h3>
+
+<pre><code class="lang-txt">角色变量：Wolf Scout Pack Leader。
+
+必须保留：用户实际构筑的队长头部、power weapon、装备、背包和肩甲。视觉上比普通 Hunter 更有指挥者身份，但不增加王冠、披风或不在实物上的旗帜。
+
+渲染目标：冷灰蓝或深蓝灰侦查甲；灰褐皮毛；黑铁 power weapon；一个暗红识别点；冰蓝符文可少量出现。比其他 Wolf Scouts 亮半档，但明显暗于 Logan、Arjac 和圣诞包主力。
+
+多视角必须清楚显示队长武器、肩甲徽记、背包、腰间装备和靴底泥污。</code></pre>
+
+<h3 id="05c-持牙者-医疗专家-fangbearer">05C｜持牙者（医疗专家）（Fangbearer）</h3>
+
+<pre><code class="lang-txt">角色变量：Wolf Scout Fangbearer，战地医护专家。
+
+必须保留：用户实物中的医护包、药剂、工具、针具、狼牙或医疗标记。不要凭空添加现代十字医疗符号。
+
+渲染目标：深冷灰侦查甲为主，医疗装备使用骨白、灰白和少量暗红绷带；药剂或仪器可以用极少冰蓝点光；皮革和帆布用棕灰区分。暗红必须集中在绷带、符带或小标记，不扩展成大面积红袍。
+
+输出必须展示医护装备的正面、侧面和背面位置，方便落笔。</code></pre>
+
+<h3 id="05d-霜眼-射手-frosteye">05D｜霜眼（射手）（Frosteye）</h3>
+
+<pre><code class="lang-txt">角色变量：Wolf Scout Frosteye，marksman。
+
+必须保留：用户实际构筑的长程武器、瞄具、护目镜、伪装布和头部。不要把武器改成 Gunner 的 plasma gun。
+
+渲染目标：隐蔽优先。侦查甲使用最暗的一档蓝灰；伪装布为灰白、冷灰和褪蓝的不规则块面；瞄具和镜片用很小的冰蓝或冷白反光；枪械主体黑铁，刃口和瞄具边缘才亮。
+
+多视角重点展示：武器长度、枪口、瞄具、伪装布边界、背包和伏击姿态。不要给 Frosteye 加大面积发光或鲜红标记。</code></pre>
+
+<h3 id="05e-枪手-等离子-gunner">05E｜枪手（等离子）（Gunner）</h3>
+
+<pre><code class="lang-txt">角色变量：Wolf Scout Gunner，plasma gun specialist。
+
+必须保留：用户实物的 plasma gun、散热结构、弹匣、背包、头部和手臂姿态。不要替换成 Frosteye 的长枪或 Trapmaster 的 plasma pistol。
+
+渲染目标：侦查甲暗蓝灰；plasma gun 枪体黑铁；线圈和散热槽用冰蓝渐变，核心近白但面积极小；能量光只影响枪械旁边最近的甲片，不做全身 OSL。
+
+多视角必须清楚显示枪管、线圈、散热口和背部电源或弹药连接。枪口内部保持暗。</code></pre>
+
+<h3 id="05f-陷阱专家-trapmaster">05F｜陷阱专家（Trapmaster）</h3>
+
+<pre><code class="lang-txt">角色变量：Wolf Scout Trapmaster，携带 haywire mine 与 plasma pistol 的爆破专家。
+
+必须保留：用户实物的 haywire mine、plasma pistol、爆破工具、线缆、腰包和布带。不要凭空增加大型炸药箱或机械无人机。
+
+渲染目标：暗蓝灰侦查甲；haywire mine 使用黑铁、旧铜和少量冰蓝电弧；plasma pistol 使用黑铁与冰蓝线圈；工具袋使用灰褐皮革；红色只留在安全标记、布带或一个小警示点。
+
+多视角重点展示地雷如何固定、线缆走向、手枪位置和背包装备。电弧要少，不能遮住模型结构。</code></pre>
+
+<h3 id="05g-符文祭司斯卡尔德-rune-priest-skjald">05G｜符文祭司斯卡尔德（Rune Priest Skjald）</h3>
+
+<pre><code class="lang-txt">角色变量：Rune Priest Skjald，Wolf Scouts 的 Rune Priest / psyker。
+
+必须保留：用户实物的符文石、法器、披肩、头部、护符和装备。不要把他改成 Logan、普通 Librarian 或增加悬浮法阵。
+
+渲染目标：暗蓝灰侦查甲与灰褐皮毛为主体；符文石使用骨白、冰蓝和少量暗红刻痕；Elemental Storm 表现为小范围冷蓝雾、碎雪和符文光，不覆盖模型，不生成巨型闪电背景。法器材质与盔甲分开，符文亮点集中在石头和手部附近。
+
+多视角必须显示符文石、法器、背包、披肩和脚下雪地。保持暗部足够多，让 Rune Priest 仍然像雪线侦查兵。</code></pre>
+
+<h3 id="05h-猎手-hunter">05H｜猎手（Hunter）</h3>
+
+<pre><code class="lang-txt">角色变量：Wolf Scout Hunter，基础侦查兵 / trooper。
+
+必须保留：用户实物的头部、plasma pistol、近战武器、腰包、布料和肩甲。Hunter 可以重复构筑，但每个实际模型必须以自己的照片为准。
+
+渲染目标：最朴素、最适合批量参考的 Wolf Scout。深蓝灰侦查甲、冷灰伪装布、黑铁 plasma pistol、灰褐皮革和一个暗红识别点。冰蓝只放在线圈和眼睛。不要给 Hunter 增加 Pack Leader 的 power weapon、Fangbearer 的医护包或 Trapmaster 的地雷。
+
+输出正面 3/4、背面 3/4 和完整 2×3 多视角板。重点显示基础装备如何在不同角度保持一致。</code></pre>
+
+<h3 id="07-每个角色必须产出的文件">07｜每个角色必须产出的文件</h3>
+
+<pre><code class="lang-txt">角色：
+模型结构确认：
+盔甲：阴影 / 主色 / 高光
+皮毛：阴影 / 主色 / 毛尖
+骨饰：阴影 / 主色 / 尖端
+武器：黑铁、冷钢或能量件
+布料：颜色与高光范围
+识别点：
+底座：
+仍需用户实物确认：</code></pre>
+
+<h3 id="08-统一负面提示词">08｜统一负面提示词</h3>
+
+<pre><code class="lang-txt">negative prompt:
+wrong Warhammer faction, wrong kit, generic Space Marine, generic Viking armour, different head, different weapon, extra weapon, missing weapon, duplicated weapon, invented shoulder pad, invented cloak, invented banner, invented pet, extra wolf, merged miniatures, fused hands, missing fingers, extra fingers, melted face, oversized snow, pure white armour, neon red Christmas palette, green and red full-body costume, glossy plastic, airbrush glow covering details, excessive OSL, unreadable armour panels, random runes, random text, fake rules card, wrong scale, different pose between views, inconsistent base, mirrored equipment, different miniature in the rear view, cropped feet, hidden backpack, hidden weapon, low detail, blurry edges, photorealistic human, cartoon style</code></pre>
+
+<h2 id="狼团原项目的执行顺序">狼团原项目的执行顺序</h2>
+
+<ol>
+<li>先上传官方商品页截图和用户实物照片，不要只给文字提示。</li>
+<li>先生成 Logan、Arjac、一个 Wolf Guard Terminator、Fenrisian Wolf、Pack Leader 五个测试对象。</li>
+<li>确认“同一模型多视角不变”后，再复制 Wolf Guard Terminator 槽位到 WG-T01–WG-T15。</li>
+<li>按用户实际装配选择 Wolf Scouts 的 5 名人形，不把 7 个专家全部当作实际库存。</li>
+<li>完成渲染后，把角色名、实际武器、头部和仍需确认的角度回填到主图鉴。</li>
+</ol>
+
+<aside class="callout callout-yellow_bg"><span class="callout-icon">⚠️</span><div>官方图可以用于确认整体色块、材质和模型雕刻，但不能代替用户实物照片。特别是 15 个 Wolf Guard Terminator 和 Wolf Scouts 的不同专家构筑，必须以实际装配后的模型为最终依据。</div></aside>
+<p class="footer-note">私有笔记站点 · 内容忠实于 Notion 原文，未改写数字/色号/结论。更新请告知助手推送。</p>
+</main>
+
+</body>
+</html>
