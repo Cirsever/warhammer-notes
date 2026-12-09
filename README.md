@@ -1,16 +1,14 @@
-# 战锤笔记（私有）
+# 战锤笔记
 
 把 Notion 里与战锤（Warhammer 40k / Kill Team / 微缩模型涂装）相关的内容汇总成纯静态网页。
 
 ## 怎么看
 
-本仓库是 **private**。免费 GitHub 账号不能对私有仓库开启 GitHub Pages，所以不要指望用 `*.github.io` 在线访问。
+线上地址：https://cirsever.github.io/warhammer-notes/
 
-推荐方式：
+仓库已改为公开，并通过 GitHub Pages 从 `main` 分支根目录发布（本人 2026-12-09 确认网页可以公开）。推送到 `main` 后 Pages 会自动重新部署。
 
-1. 在 GitHub 网页打开本仓库 → Code → Download ZIP
-2. 解压后用浏览器直接打开根目录的 `index.html`
-3. 或在本机克隆后：`python3 -m http.server 8080`（在仓库根目录），再访问 `http://127.0.0.1:8080`
+本地查看：在仓库根目录运行 `python3 -m http.server 8080`，再访问 `http://127.0.0.1:8080`。
 
 ## 结构
 
@@ -22,6 +20,6 @@
 
 ## 更新
 
-告诉助手要改什么，由助手改文件并推送到本仓库。不要把仓库设为 public，也不要开启会公开内容的 Pages。
+告诉助手要改什么，由助手改文件并推送到本仓库的 `main` 分支，Pages 会自动更新。
 
 整理日期以各页页脚为准。
